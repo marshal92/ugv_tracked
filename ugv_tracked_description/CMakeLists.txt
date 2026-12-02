@@ -1,8 +1,7 @@
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.22)
 project(ugv_tracked_description)
 
 find_package(ament_cmake REQUIRED)
-find_package(urdf REQUIRED)
 
 install(
   DIRECTORY launch urdf rviz meshes
